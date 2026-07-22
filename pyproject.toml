@@ -1,0 +1,24 @@
+[project]
+name = "medical-ai-chatbot"
+version = "1.0.0"
+description = "General health-information chatbot (FastAPI + Anthropic Claude), deployable on Vercel."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "fastapi>=0.110.0",
+    "anthropic>=0.34.0",
+    "pydantic>=2.6.0",
+    "python-dotenv>=1.0.1",
+    "uvicorn>=0.29.0",
+]
+
+[project.optional-dependencies]
+dev = ["uvicorn[standard]>=0.29.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []

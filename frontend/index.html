@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediGuide — Health Information Assistant</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 24" aria-hidden="true">
+          <polyline points="0,12 10,12 14,3 18,21 22,12 40,12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h1>MediGuide</h1>
+          <p class="tagline">General health information, explained clearly</p>
+        </div>
+      </div>
+      <span class="status-pill" id="status-pill">
+        <span class="dot"></span> Connected
+      </span>
+    </header>
+
+    <div class="disclaimer-bar">
+      <strong>Not a medical provider.</strong> MediGuide shares general information only. For diagnosis, treatment, or emergencies, contact a licensed clinician or call your local emergency number.
+    </div>
+
+    <main class="chat-wrap" id="chat-wrap">
+      <div class="chat-log" id="chat-log">
+        <div class="msg msg-assistant">
+          <div class="msg-bubble">
+            Hi, I'm MediGuide. Ask me about symptoms, conditions, medications, or how to prepare for a doctor's visit — I'll give you clear general information and help you know when to seek care.
+          </div>
+        </div>
+      </div>
+
+      <form class="composer" id="composer">
+        <textarea
+          id="input"
+          placeholder="Describe what's going on, or ask a health question…"
+          rows="1"
+          maxlength="4000"
+          required
+        ></textarea>
+        <button type="submit" id="send-btn" aria-label="Send message">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M3 11.5L21 3l-8.5 18-2.2-7.3L3 11.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
